@@ -4,7 +4,7 @@
 ; Output: Output\RecFlareSetup.exe
 
 [Setup]
-AppId={{8E1D2A7B-6C43-4F0A-9B7E-3D5F80C21A96}
+AppId={{c4e63aaf-2da4-492d-ad3f-f69ee118d18f}
 AppName=RecFlare
 AppVersion=2026.1
 AppPublisher=RecFlare project
